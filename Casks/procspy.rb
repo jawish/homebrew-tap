@@ -1,6 +1,8 @@
+# Rendered by `cargo xtask release cask`. Do not edit the tap's copy by hand:
+# change this template, or the release data it reads from releases.json.
 cask "procspy" do
-  version "1.0.0"
-  sha256 "2ee127bbe470f656761086c71ffc777e6c988fab28683d93569ee8c58cdbfeb9"
+  version "1.1.0"
+  sha256 "664ca8bd093d96e5d21ea4b6e672864fa3fef2ccef613405b9a5433e67cf817e"
 
   url "https://procspy.app/dl/ProcSpy-#{version}.dmg"
   name "ProcSpy"
